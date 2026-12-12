@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>登入 · 3D 虛擬辦公室</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/vendor/noto-sans-tc/chinese-traditional-400.css" />
+    <link rel="stylesheet" href="/vendor/noto-sans-tc/chinese-traditional-700.css" />
+    <link rel="stylesheet" href="/login-assets/login.css" />
+  </head>
+  <body>
+    <main class="login-shell">
+      <section class="hero" aria-hidden="true">
+        <p class="eyebrow">AI 助理團隊</p>
+        <h1>3D 虛擬辦公室</h1>
+        <p class="lead">工作、等待、出錯、完成、閒置。推開玻璃門之前，先看每個人在哪裡。</p>
+        <div class="zones">
+          <span style="--c:#F59E0B">總經理室</span>
+          <span style="--c:#EF4444">行銷統籌部</span>
+          <span style="--c:#3B82F6">策略調研部</span>
+          <span style="--c:#8B5CF6">內容產製部</span>
+          <span style="--c:#10B981">營運互動部</span>
+          <span style="--c:#0284C7">私域與數據技術部</span>
+          <span style="--c:#D4896A">休息區</span>
+        </div>
+      </section>
+      <section class="card">
+        <h2>進入辦公室</h2>
+        <p class="card-note">請輸入通行密碼。密碼只存在伺服器環境變數，不會寫進頁面。</p>
+        <form id="login-form">
+          <label for="password">通行密碼</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required maxlength="256" />
+          <p id="login-error" role="alert"></p>
+          <button type="submit">進入辦公室</button>
+        </form>
+      </section>
+    </main>
+    <script type="module" src="/login-assets/login.js"></script>
+  </body>
+</html>

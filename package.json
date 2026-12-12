@@ -1,0 +1,23 @@
+{
+  "name": "virtual-office",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "3D 虛擬辦公室：AI 助理團隊即時狀態看板",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test tests/*.test.js",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans-tc": "^5.2.5",
+    "express": "^4.21.2",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.1"
+  }
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>3D 虛擬辦公室</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/vendor/noto-sans-tc/chinese-traditional-400.css" />
+    <link rel="stylesheet" href="/vendor/noto-sans-tc/chinese-traditional-700.css" />
+    <link rel="stylesheet" href="/css/app.css" />
+    <script src="/js/theme-boot.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene"></canvas>
+      <aside id="hud" class="hud">
+        <div class="hud-head">
+          <div class="titles">
+            <h1>3D 虛擬辦公室</h1>
+            <p id="hud-sub">助理團隊</p>
+          </div>
+          <label class="sim">
+            <input id="sim-toggle" type="checkbox" checked />
+            <span class="sim-ui" aria-hidden="true"></span>
+            <span>模擬模式</span>
+          </label>
+          <div class="hud-actions">
+            <div class="theme-switch">
+              <button id="theme-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="theme-menu" aria-label="切換辦公室外觀風格" title="切換辦公室外觀風格">
+                <span class="theme-dot" aria-hidden="true"></span>
+                <span>風格</span>
+                <span id="theme-name" class="theme-name">辣台紅金總部</span>
+              </button>
+              <div id="theme-menu" class="theme-menu" role="group" aria-label="辦公室外觀風格" hidden></div>
+            </div>
+            <span id="quality-pill">畫質 高</span>
+            <button id="hud-toggle" type="button" aria-expanded="true">收合</button>
+            <button id="logout" type="button">登出</button>
+          </div>
+        </div>
+        <div class="hud-body">
+          <p id="sim-note"></p>
+          <div id="counts" class="counts"></div>
+          <div id="roster" class="roster"></div>
+        </div>
+      </aside>
+      <div id="tooltip" hidden>
+        <div class="tip-row">
+          <strong id="tip-name"></strong>
+          <span id="tip-role" hidden></span>
+        </div>
+        <div id="tip-dept"></div>
+        <div id="tip-status"></div>
+        <p id="tip-desc"></p>
+      </div>
+      <div id="loading">正在準備辦公室…</div>
+    </div>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "/vendor/three/build/three.module.js",
+          "three/addons/": "/vendor/three/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

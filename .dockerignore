@@ -1,0 +1,10 @@
+node_modules
+npm-debug.log
+.env
+.git
+tests
+scripts
+playwright-report
+test-results
+*.md
+!README.md
